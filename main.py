@@ -1,3 +1,4 @@
+python-telegram-bot==20.7
 from telegram import Update, ReplyKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, ContextTypes, filters
 import json, os
